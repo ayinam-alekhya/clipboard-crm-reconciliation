@@ -1,0 +1,7 @@
+requests>=2.32,<3
+beautifulsoup4>=4.12,<5
+rapidfuzz>=3.9,<4
+python-dotenv>=1,<2
+pytest>=8,<10
+urllib3>=2.7,<3
+streamlit>=1.45,<2

@@ -1,0 +1,3 @@
+# Use crontab -e only when ready to activate. Replace every /absolute/project path.
+# 06:00 in the cron daemon's local timezone. See README for timezone details.
+0 6 * * * cd /absolute/project && /absolute/project/.venv/bin/python -m reconciliation --env-file /absolute/project/.env --output /absolute/project/data >> /absolute/project/data/reconciliation-cron.log 2>&1
